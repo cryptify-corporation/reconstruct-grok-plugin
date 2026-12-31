@@ -1,6 +1,6 @@
 # Reconstruct for Grok Build
 
-Turn published products into code and editable designs from Grok Build Desktop (formerly Cursor). The plugin adds the [Reconstruct](https://reconstruct.dev) MCP server and four agent skills.
+Turn published products into code and editable designs from Grok Build Desktop (formerly Cursor). The plugin adds the [Reconstruct](https://reconstruct.dev) MCP server and agent skills.
 
 ## Install
 
@@ -12,8 +12,11 @@ Run **Developer: Reload Window**, open **Customize → MCPs** and sign in to Rec
 
 ## What you can do
 
+- Find interface examples and compare how several products solve the same task.
 - Find a published product and get its code: the whole product, one page, one section, its components or its design tokens.
 - Put the result into an existing project.
+- Turn a generated project into your own site: texts, links, pictures, brand colors and sections.
+- Restore original assets you have the rights to with Reconstruct CLI, on your computer.
 - Map design tokens, export web designs to Figma or Penpot, and get fonts and images that are available for download.
 - Compare your code with the reference and get a list of the differences.
 

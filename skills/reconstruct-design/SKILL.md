@@ -21,7 +21,7 @@ For web products call `reconstruct_product_design_layout(product, target)` with 
 
 1. Request `include=["fonts"]`, `include=["assets"]` or `include=["media"]` from `get_product_info`. Filter assets or media by type or query. Follow each list's `hasMore` with offset and limit.
 2. Check `downloadable`, `reason` and any source `restriction`. For eligible items pass only the needed asset or media IDs or font `files[]` IDs in `assets` to `get_product_assets`. If none qualify, explain why and stop.
-3. Check `files`, `restricted`, `missing` and `disclaimer`. A blocked selection may have no archive. All unknown IDs produce a not-found error. Never fetch view-only originals separately. When `recovery` is present, say that a user who has the rights to the originals can restore them in a reconstructed project with Reconstruct CLI, and run it only at their request.
+3. Check `files`, `restricted`, `missing` and `disclaimer`. A blocked selection may have no archive. All unknown IDs produce a not-found error. Never fetch view-only originals separately. When `recovery` is present, say that a user who has the rights to the originals can restore them in a reconstructed project with Reconstruct CLI. Run it only at their request; the `reconstruct-recover` skill has the steps.
 4. For replacements preserve `recordId`, `licence`, `warning` and the accompanying `licenses/<recordId>/` files. Describe any substitutions and unresolved gaps.
 
 For any archive, GET the private signed `download.url` before expiry without credentials, or use local `download.path` on stdio. Check `sha256` before extracting in a clean directory.
