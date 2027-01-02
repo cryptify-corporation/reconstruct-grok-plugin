@@ -1,7 +1,7 @@
 {
   "name": "reconstruct",
   "displayName": "Reconstruct",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "Explore published products with Reconstruct MCP and agent skills. Generate and integrate code, restore your own assets, map design tokens, export web designs to Figma or Penpot, and compare your implementation with a reference.",
   "author": {
     "name": "Cryptify",

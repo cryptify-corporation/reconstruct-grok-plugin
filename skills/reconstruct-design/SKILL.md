@@ -15,7 +15,7 @@ Use `page` or `theme` for narrower scope. The optional `include` accepts `colors
 
 ## Editable design
 
-For web products call `reconstruct_product_design_layout(product, target)` with `target=figma` or `target=penpot`. Supply surface, version or view as needed. Omit platform and format. Open the returned `file` from the ZIP. Import `design.penpot` in Penpot or use the Reconstruct Figma plugin for `design.figma.json`. Follow the import README. Report page and board counts, `truncated`, any `failures` and the families in `missingFonts`: Penpot does not have them, and the user adds them to their Penpot team only if they have the fonts and the rights to use them. The file is drawn with substitutes; mention `recovery` as in the code results and never run it unprompted. Generating tokens or exporting a design can use the monthly allowance.
+For web products call `reconstruct_product_design_layout(product, target)` with `target=figma` or `target=penpot`. Supply surface, version or view as needed. Omit platform and format. Open the returned `file` from the ZIP. Import `design.penpot` in Penpot or use the Reconstruct Figma plugin for `design.figma.json`. Follow the import README. Report page and board counts, `truncated`, any `failures` and the families in `missingFonts`: Penpot does not have them, and the user adds them to their Penpot team only if they have the fonts and the rights to use them. The file is drawn with substitutes; mention `recovery` as in the code results and never run it unprompted. The `reconstruct-recover` skill has the steps to put restored images and fonts into the file. Generating tokens or exporting a design can use the monthly allowance.
 
 ## Files
 

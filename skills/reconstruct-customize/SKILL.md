@@ -22,7 +22,7 @@ List what the user has to provide: product name, texts, links, pictures, logo, b
 | Pictures, videos and other files | Put the user's file at the path listed in the README, in the same format and with similar proportions |
 | Fonts | Add the files the user has a licence for and point the `@font-face` rules at them |
 
-- Keep the `data-reconstruct-id` attribute on elements you move or restyle, because their animations find them by it. When you repeat a section, check that its animation still works in both places.
+- Keep the `data-reconstruct-id` attribute on elements you move or restyle, or their animations stop. When you repeat a section, check that its animation still works in both places.
 - Keep text close to the length of the placeholder. If it is longer, check wrapping at a phone width.
 - Leave the `@reconstruct-dev` packages, `src/data/provenance.json`, `licenses/` and `THIRD_PARTY_NOTICES.md` as they are.
 - Set the page title, description, language, icon and share picture. Point forms at the user's own endpoint or say that they do nothing yet.
